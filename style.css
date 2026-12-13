@@ -1,0 +1,63 @@
+
+*{box-sizing:border-box}
+body{background:#fcfbf7;color:#182539;font:17px/1.54 Arial,sans-serif;margin:auto;width:min(90%,850px);padding:25px 0 30px}
+a{color:#164fac;text-decoration-thickness:1px;text-underline-offset:4px}
+a:hover,summary:hover{color:#a93725}
+header{display:grid;grid-template-columns:1fr 235px;gap:55px;align-items:center;padding:20px 0 55px}
+img{display:block;width:100%;border-radius:12px;aspect-ratio:1/1.13;object-fit:cover}
+h1,h2{font:normal 34px/1.08 Georgia,serif;letter-spacing:-.04em;margin:0}
+h1{font-size:clamp(49px,7vw,76px)}
+h1 span{color:#215ab6}
+p{margin:15px 0;color:#404e61}
+nav{display:flex;gap:10px 21px;flex-wrap:wrap;font-size:15px;font-weight:bold;margin-top:22px}
+h2{margin-bottom:14px}
+article,details,footer{border-top:1px solid #d3d7dc;padding:21px 0}
+article{display:grid;grid-template-columns:31% 1fr;gap:22px}
+h3{font-size:18px;margin:0;letter-spacing:-.025em}
+small,footer{color:#586579;font-size:14px}
+article p{margin:0;font-size:16px}
+summary{cursor:pointer;color:#164fac;font-weight:bold;font-size:16px}
+details a{display:block;margin:14px 0;font-size:16px}
+aside{margin:30px 0 42px;max-width:680px}
+footer{display:flex;justify-content:space-between}
+@media(max-width:680px){body{padding-top:26px}header{display:flex;flex-direction:column-reverse;gap:20px;align-items:start;padding:0 0 40px}img{width:124px;aspect-ratio:1}article{display:block}article p{margin-top:8px}nav{gap:14px}h2{font-size:30px}}
+
+body{background:#fffcf4;color:#172e45}
+h1 span{color:#ed5733}
+figure{margin:0;position:relative;transform:rotate(3deg)}
+img{border:7px solid white;border-radius:2px;box-shadow:0 2px 7px #49331730}
+figure:before{content:"";position:absolute;width:42%;height:25px;background:#ffda68ca;left:29%;top:-10px;transform:rotate(-9deg)}
+.play{position:absolute;width:53%;bottom:-10%;left:-21%;transform:rotate(-9deg)}
+article{grid-template-columns:72px 27% 1fr;gap:18px;align-items:start}
+.art{width:66px;transform:rotate(-6deg)}
+article:nth-of-type(2) .art{transform:rotate(9deg)}
+aside{max-width:none}
+.tiles{width:135px;float:right;margin:10px 0 14px 32px}
+h2{width:fit-content;background:linear-gradient(177deg,transparent 74%,#ffdc76 75% 89%,transparent 90%)}
+small{color:#267065}
+@media(max-width:680px){figure{width:141px;margin:12px 0 6px 16px}img{width:100%;border-width:5px}.play{left:84%;bottom:4%;width:78%}article{display:grid;grid-template-columns:54px 1fr;gap:7px 12px}.art{width:52px}article p{grid-column:1/-1;margin:0}.tiles{width:86px;margin:10px 0 8px 14px}}
+
+.menu{align-items:center;margin:0 0 34px;gap:26px;font-weight:normal}
+.menu a{text-decoration:none;color:#172e45;padding:5px 0}
+.menu a:last-child{margin-left:auto;color:#164fac}
+.menu [aria-current],.menu a:hover{box-shadow:inset 0 -4px #ffdc76}
+.menu a:focus-visible,a:focus-visible{outline:2px solid #215ab6;outline-offset:4px}
+.heading{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
+.heading a,.more{font-size:15px}
+.heading a{white-space:nowrap}
+.title{display:flex;align-items:center;gap:25px;margin:50px 0 34px}
+.title svg{width:88px;transform:rotate(6deg)}
+section{margin-bottom:42px;scroll-margin:20px}
+section article{grid-template-columns:30% 1fr}
+section h3{line-height:1.28;margin:4px 0}
+section small{display:block;margin-top:6px}
+.more{display:block;width:fit-content;margin-top:6px}
+.story{display:grid;grid-template-columns:100px 1fr;gap:15px;padding:14px 0;border-top:1px solid #d3d7dc;align-items:baseline;text-decoration:none}
+.story:hover span{text-decoration:underline}
+.story small{margin:0;font-variant-numeric:tabular-nums}
+.paper{border-top:1px solid #d3d7dc;padding:18px 0}
+.paper h3{font:normal 25px/1.18 Georgia,serif;max-width:690px}
+.paper p{font-size:16px;margin:10px 0}
+.paper a{font-size:15px}
+@media(max-width:680px){.menu{gap:15px;font-size:14px;margin-bottom:26px}.title{margin:25px 0;gap:18px}.title svg{width:64px}.heading a{font-size:14px}.heading h2{font-size:27px}section article{display:block}section small{margin:0}.story{display:block}.story small{margin-bottom:4px}.paper h3{font-size:22px}}
+@media(max-width:365px){.menu{gap:11px}.heading h2{font-size:24px}.heading a{font-size:13px}}

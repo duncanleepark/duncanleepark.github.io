@@ -13,59 +13,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Duncan Park</title>
 <meta name="description" content="Duncan Park studies math and computer science at Cornell. Projects in sports analytics, machine learning and campus life.">
-<style>
-*{box-sizing:border-box}
-body{background:#fcfbf7;color:#182539;font:17px/1.54 Arial,sans-serif;margin:auto;width:min(90%,850px);padding:58px 0 30px}
-a{color:#164fac;text-decoration-thickness:1px;text-underline-offset:4px}
-a:hover,summary:hover{color:#a93725}
-header{display:grid;grid-template-columns:1fr 235px;gap:55px;align-items:center;padding:20px 0 55px}
-img{display:block;width:100%;border-radius:12px;aspect-ratio:1/1.13;object-fit:cover}
-h1,h2{font:normal 34px/1.08 Georgia,serif;letter-spacing:-.04em;margin:0}
-h1{font-size:clamp(49px,7vw,76px)}
-h1 span{color:#215ab6}
-p{margin:15px 0;color:#404e61}
-nav{display:flex;gap:10px 21px;flex-wrap:wrap;font-size:15px;font-weight:bold;margin-top:22px}
-h2{margin-bottom:14px}
-article,details,footer{border-top:1px solid #d3d7dc;padding:21px 0}
-article{display:grid;grid-template-columns:31% 1fr;gap:22px}
-h3{font-size:18px;margin:0;letter-spacing:-.025em}
-small,footer{color:#586579;font-size:14px}
-article p{margin:0;font-size:16px}
-summary{cursor:pointer;color:#164fac;font-weight:bold;font-size:16px}
-details a{display:block;margin:14px 0;font-size:16px}
-aside{margin:30px 0 42px;max-width:680px}
-footer{display:flex;justify-content:space-between}
-@media(max-width:680px){body{padding-top:26px}header{display:flex;flex-direction:column-reverse;gap:20px;align-items:start;padding:0 0 40px}img{width:124px;aspect-ratio:1}article{display:block}article p{margin-top:8px}nav{gap:14px}h2{font-size:30px}}
+<link rel="stylesheet" href="style.css">
+</head><body><nav class="menu" aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="projects.html">Projects</a><a href="writing.html">Writing</a><a href="Duncan%20Park%20-%20Resume.pdf" target="_blank" rel="noopener">Résumé ↗</a></nav>
 
-body{background:#fffcf4;color:#172e45}
-h1 span{color:#ed5733}
-figure{margin:0;position:relative;transform:rotate(3deg)}
-img{border:7px solid white;border-radius:2px;box-shadow:0 2px 7px #49331730}
-figure:before{content:"";position:absolute;width:42%;height:25px;background:#ffda68ca;left:29%;top:-10px;transform:rotate(-9deg)}
-.play{position:absolute;width:53%;bottom:-10%;left:-21%;transform:rotate(-9deg)}
-article{grid-template-columns:72px 27% 1fr;gap:18px;align-items:start}
-.art{width:66px;transform:rotate(-6deg)}
-article:nth-of-type(2) .art{transform:rotate(9deg)}
-aside{max-width:none}
-.tiles{width:135px;float:right;margin:10px 0 14px 32px}
-h2{width:fit-content;background:linear-gradient(177deg,transparent 74%,#ffdc76 75% 89%,transparent 90%)}
-small{color:#267065}
-@media(max-width:680px){figure{width:141px;margin:12px 0 6px 16px}img{width:100%;border-width:5px}.play{left:84%;bottom:4%;width:78%}article{display:grid;grid-template-columns:54px 1fr;gap:7px 12px}.art{width:52px}article p{grid-column:1/-1;margin:0}.tiles{width:86px;margin:10px 0 8px 14px}}
-</style></head>
-<body>
 <header><div><h1>Duncan Park<span>.</span></h1>
 <p>Hi! I'm Duncan, a New Yorker, sports lover, and proud Korean-Taiwanese American. I study math and computer science at Cornell, and am always looking for ways to apply my academic interests in real-world projects.</p>
 <p>I build models for Cornell football and co-founded CampusCrumbs. Last summer, I worked on predicting drug side effects at Mount Sinai.</p>
-<nav><a href="mailto:duncanleepark@gmail.com">Email</a><a href="https://github.com/duncanleepark">GitHub</a><a href="https://www.linkedin.com/in/duncan-park-785548282/">LinkedIn</a><a href="Duncan Park - Resume.pdf">Resume</a></nav></div>
+<nav aria-label="Contact"><a href="mailto:duncanleepark@gmail.com">Email</a><a href="https://github.com/duncanleepark">GitHub</a><a href="https://www.linkedin.com/in/duncan-park-785548282/">LinkedIn</a></nav></div>
 <figure><img src="pineapple.jpeg" alt="Duncan holding a drink served in a pineapple"><svg class="play" aria-hidden="true" viewBox="0 0 124 85" fill="none" stroke="#172e45" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><g stroke="#fffcf4" stroke-width="7"><path id="route" d="M14 69Q25 28 53 45T110 12M96 17L111 10 112 26"/></g><use href="#route" stroke="#215ab6" stroke-width="3.5"/><circle cx="13" cy="73" r="7" fill="#ffd044"/><path stroke="#f05c38" stroke-width="5" d="M34 12l13 14m-14 0L48 12M84 61l14 12m-14 1 13-14"/></svg></figure></header>
-<main><h2>Selected work</h2>
+<main><div class="heading"><h2>Selected work</h2><a href="projects.html">All projects →</a></div>
 <article><svg class="art" aria-hidden="true" viewBox="0 0 72 72" fill="none" stroke="#172e45" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path fill="#ffd55f" d="M10 21Q31 6 61 18L46 47q-4 12-6 3l-6 13z"/><path fill="#e99b51" d="M7 18Q29 0 62 13q8 6-1 11Q34 12 12 26q-8 1-5-8Z"/><g fill="#ee5333"><circle cx="26" cy="30" r="5"/><circle cx="46" cy="28" r="5"/><circle cx="35" cy="44" r="4"/></g><path d="M55 50l5 3m-9 3 2 5" stroke="#e55b35"/></svg><div><h3>CampusCrumbs</h3><small>Co-founder</small></div><p>We’re building an app that helps Cornell students find free food at campus events.</p></article>
 <article><svg class="art" aria-hidden="true" viewBox="0 0 72 72" fill="none" stroke="#172e45" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 35 27 14 51 17 58 40 36 55Z M15 35 5 46M51 17l9-10M36 55l3 12M21 35l8-14M51 39l-14 10"/><circle cx="15" cy="35" r="8" fill="#58bea4"/><circle cx="51" cy="17" r="7" fill="#ff784f"/><circle cx="36" cy="55" r="9" fill="#87baff"/></svg><div><h3>Predicting drug reactions</h3><small>Ma’ayan Lab · Mount Sinai</small></div><p>I worked with 14.8 million adverse event reports to study whether combining a drug’s chemical structure with its effects on gene expression helps predict side effects. <a href="https://docs.google.com/presentation/d/1oYKX062zfk4bf4J5vZlAs86LZ9OOs8j1VN1WUgi5guM/edit?slide=id.g3f3cff1a1c0_1_0#slide=id.g3f3cff1a1c0_1_0">Research slides</a></p></article>
 <article><svg class="art" aria-hidden="true" viewBox="0 0 72 72" fill="none" stroke="#172e45" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 17q22-8 32 17m-11-4 12 6 1-12M54 51q-14 16-33 5m10-5-12 4 5 10M11 44q-5-9 2-18m-9 6 10-8 3 11"/><circle cx="19" cy="13" r="9" fill="#ffce44"/><circle cx="58" cy="44" r="9" fill="#ff714c"/><circle cx="12" cy="51" r="8" fill="#67bba2"/></svg><div><h3>Ranking sports teams</h3><small>Independent research</small></div><p>How well can you rank teams using only who beat whom? I used Markov chains to test that idea across the NFL, NBA, NHL and MLS. <a href="https://docs.google.com/presentation/d/1xS5J4FljKSowM-ZWn6VPKKIubfDZ0-ukQ-6KfULsKQM/edit?slide=id.g4dfce81f19_0_45#slide=id.g4dfce81f19_0_45">Ranking method</a></p></article>
-<details><summary>More sports projects</summary>
-<a href="https://docs.google.com/presentation/d/1CqiY3KrdHgf3yhpIhPVSXIQcR764iP10L0N5rTcYiRs/edit">Workload and injury risk for NFL running backs and receivers</a>
-<a href="https://docs.google.com/presentation/d/1ESqe-pZ85svYFLnz3bMmqy5K6ZHAvKq6eI_KrgZL6XM/edit?slide=id.h26eb3bb4159f171a_0_0#slide=id.h26eb3bb4159f171a_0_0">Predicting NFL field goals</a>
-<a href="https://docs.google.com/presentation/d/1iBJzLWLryp0PHWO8UtIQD5WpeqYd1Ky2YEWc5YC6eS0/edit?slide=id.ged3401ed36_1_0#slide=id.ged3401ed36_1_0">Forecasting wide receiver stats</a>
-<a href="https://cornellsportsanalytics.com/">Cornell Sports Analytics Club website</a></details>
+
 <aside><svg class="tiles" aria-hidden="true" viewBox="-6 0 144 96" fill="none" stroke="#172e45" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(4 19) rotate(-12 22 30)"><rect width="44" height="62" rx="6" fill="#32a686"/><rect width="44" height="55" rx="6" fill="ivory"/><circle cx="22" cy="15" r="6" fill="#2262bd"/><circle cx="22" cy="15" r="2" fill="white" stroke="none"/><circle cx="22" cy="39" r="6" fill="#e95637"/><circle cx="22" cy="39" r="2" fill="white" stroke="none"/></g><g transform="translate(42 8) rotate(2 22 30)"><rect width="44" height="62" rx="6" fill="#32a686"/><rect width="44" height="55" rx="6" fill="ivory"/><circle cx="11" cy="12" r="6" fill="#2262bd"/><circle cx="11" cy="12" r="2" fill="white" stroke="none"/><circle cx="33" cy="12" r="6" fill="#e95637"/><circle cx="33" cy="12" r="2" fill="white" stroke="none"/><circle cx="22" cy="27" r="6" fill="#219476"/><circle cx="22" cy="27" r="2" fill="white" stroke="none"/><circle cx="11" cy="42" r="6" fill="#2262bd"/><circle cx="11" cy="42" r="2" fill="white" stroke="none"/><circle cx="33" cy="42" r="6" fill="#e95637"/><circle cx="33" cy="42" r="2" fill="white" stroke="none"/></g><g transform="translate(81 22) rotate(14 22 30)"><rect width="44" height="62" rx="6" fill="#32a686"/><rect width="44" height="55" rx="6" fill="ivory"/><circle cx="11" cy="12" r="6" fill="#2262bd"/><circle cx="11" cy="12" r="2" fill="white" stroke="none"/><circle cx="22" cy="27" r="6" fill="#e95637"/><circle cx="22" cy="27" r="2" fill="white" stroke="none"/><circle cx="33" cy="42" r="6" fill="#219476"/><circle cx="33" cy="42" r="2" fill="white" stroke="none"/></g></svg><h2>Outside of work</h2><p>My grandparents taught me to play Mahjong, and I taught my friends. I grew up playing soccer and hockey in New York City, but my parents and grandparents are from Buffalo. That’s how I ended up rooting for the Bills and Sabres.</p><p>If we’re talking about food in NYC, I’m still thinking about the galbi at Hojokban.</p></aside></main>
 <footer>Duncan Park<a href="mailto:duncanleepark@gmail.com">Get in touch</a></footer></body></html>
